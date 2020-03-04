@@ -8,7 +8,7 @@ independent activity files
 page controllers
 ### models
 another class
-### [system]()
+### [system](https://github.com/CrxzyChen/QuickAndroid/wiki/System)
 framework engine core
 ### tools
 many tools supported by framework
