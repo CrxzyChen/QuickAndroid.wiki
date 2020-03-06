@@ -6,7 +6,7 @@
 Main application, process globe Variable.
 ## [QuickActivity]()
 An activity demo include some useful mothod or class.
-## [QuickPageModel]()
+## [QuickPageModel](https://github.com/CrxzyChen/QuickAndroid/wiki/QuickPageModel)
 The core of framework，create a page tree record all layer pages information to help manage.
 ## [PageBase](https://github.com/CrxzyChen/QuickAndroid/wiki/PageBase)
 Page controller prototype， include base method and property.
