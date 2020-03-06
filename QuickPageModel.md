@@ -52,5 +52,18 @@ public class Page
 #### Method
 |method|access modifiler|type|parameters|return|description|
 |-|-|-|-|-|-|
-|PageHandler|PageBase page|PageHandler|PageBase page|PageHandler instance|the construct method for PageHandler, initialize variable mOuterClass|
-|handleMessage|abstract public void|void|Message msg|None|override the handleMessage of Handler, limit a class Handler prototype|
+|Page|package-private|Page|int pageLevel,String fileName,Page parent, int resId|Page instance|construct of Page,  build a instance use Page parameter, include install controller definded in Dictory of controller or system default group by pageLevel|
+|getChildCount|public|int|None|child page count|provide a method of  get count of current page's child.
+|getChild|public|Page|int index|Page child|return a Page instance of current Page by index if  exist|
+|getChild| public|Page|String key|Page child|return a Page instance of current Page by key/pageName if exist|
+|getView|public|View|None|View view|return a View instance of current|
+|getKey|public|String|int index|String| translate index to key|
+|getIndex|public|int|String key|int|translate key to index|
+|addChild|package-private|void|String key, Page page|void|insert a new Page into current Page point|
+|loadView|package-private|void|None|void|instantiate View of current Page and its all child, use MainActivity instance contentView as view if current page point is root|
+|loadController|package-private|void|None|void|instanciate controller of current Page and its child's|
+|loadPageMap|package-private|void|None|void|use controller mPageMap load translate map of key and index ,and page's aliasName|
+|setKeyIndex|package-private|void|String key, int index|void|add translate Map of Key and Index with each other|
+|loadHeader|package-private|void|None|void|load header of all page|
+|getController|public|PageBase|None|PageBase controller of current page|return current controller of current page|
+|setView|public|void|View view|void|set a View instance to current Page| 
