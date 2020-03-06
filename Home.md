@@ -12,5 +12,5 @@ another class
 framework engine core
 ### tools
 many tools supported by framework
-### [views]()
+### [views](https://github.com/CrxzyChen/QuickAndroid/wiki/View)
 common view package
